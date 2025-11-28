@@ -1,0 +1,56 @@
+﻿<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Tarea3.MainPage"
+             Title="Sensor Dashboard">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="25">
+
+            <Label Text="📊 Sensor Dashboard"
+                   FontSize="28"
+                   HorizontalOptions="Center"
+                   FontAttributes="Bold" />
+
+            <!-- Acelerómetro -->
+            <Border Stroke="DarkGray" StrokeShape="RoundRectangle 20" Padding="15">
+                <VerticalStackLayout>
+                    <Label Text="Acelerómetro" FontSize="20" FontAttributes="Bold"/>
+                    <Label x:Name="AccelLabel" Text="X: 0, Y: 0, Z: 0"/>
+                </VerticalStackLayout>
+            </Border>
+
+            <!-- Giroscopio -->
+            <Border Stroke="DarkGray" StrokeShape="RoundRectangle 20" Padding="15">
+                <VerticalStackLayout>
+                    <Label Text="Giroscopio" FontSize="20" FontAttributes="Bold"/>
+                    <Label x:Name="GyroLabel" Text="X: 0, Y: 0, Z: 0"/>
+                </VerticalStackLayout>
+            </Border>
+
+            <!-- Brújula -->
+            <Border Stroke="DarkGray" StrokeShape="RoundRectangle 20" Padding="15">
+                <VerticalStackLayout>
+                    <Label Text="Brújula" FontSize="20" FontAttributes="Bold"/>
+                    <Label x:Name="CompassLabel" Text="Heading: 0°"/>
+                </VerticalStackLayout>
+            </Border>
+
+            <!-- Barómetro -->
+            <Border Stroke="DarkGray" StrokeShape="RoundRectangle 20" Padding="15">
+                <VerticalStackLayout>
+                    <Label Text="Barómetro" FontSize="20" FontAttributes="Bold"/>
+                    <Label x:Name="BarometerLabel" Text="Presión: 0 hPa"/>
+                </VerticalStackLayout>
+            </Border>
+
+            <Button Text="Ver registros últimos 10 segundos"
+        Clicked="OnShowHistoryClicked"
+        BackgroundColor="#0077DD"
+        TextColor="White"
+        CornerRadius="10"
+        Padding="14"
+        FontAttributes="Bold"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
